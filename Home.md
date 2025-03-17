@@ -22,7 +22,7 @@ Pollution Management: Tracks pollution levels and spread.
 Region Analysis & Output: Handles simulation output, regional statistics, and user-defined area analysis.
 
 
-### ****Data Structures**
+### **Data Structures**
 
 Grids/2D Arrays: Used to store the region layout and track changes over time.
 
@@ -51,7 +51,7 @@ Initializes the simulation grid with zero pollution.
 
 Outputs the initial region state.
 
-## Residential Zone Functionality
+**## Residential Zone Functionality**
 
 Purpose
 
@@ -69,7 +69,7 @@ Determines population growth based on adjacency to powerlines or populated cells
 
 Updates population values per time step.
 
-## Commercial Zone Functionality
+##** Commercial Zone Functionality**
 
 Purpose
 
@@ -85,7 +85,7 @@ Populates commercial zones based on availability of workers and goods.
 
 Updates population based on adjacent conditions.
 
-## Industrial Zone Functionality
+##** Industrial Zone Functionality**
 
 Purpose
 
@@ -101,7 +101,7 @@ Populates industrial zones based on worker availability.
 
 Generates pollution that spreads to adjacent cells.
 
-## Pollution Management
+## **Pollution Management**
 
 Purpose
 
