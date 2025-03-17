@@ -51,7 +51,7 @@ Initializes the simulation grid with zero pollution.
 
 Outputs the initial region state.
 
-**## Residential Zone Functionality**
+** ## Residential Zone Functionality**
 
 Purpose
 
@@ -69,7 +69,7 @@ Determines population growth based on adjacency to powerlines or populated cells
 
 Updates population values per time step.
 
-##** Commercial Zone Functionality**
+## ** Commercial Zone Functionality**
 
 Purpose
 
@@ -85,7 +85,7 @@ Populates commercial zones based on availability of workers and goods.
 
 Updates population based on adjacent conditions.
 
-##** Industrial Zone Functionality**
+## ** Industrial Zone Functionality**
 
 Purpose
 
@@ -117,7 +117,7 @@ Computes pollution spread.
 
 Updates pollution levels dynamically.
 
-Region Analysis & Output
+## **Region Analysis & Output**
 
 Purpose
 
